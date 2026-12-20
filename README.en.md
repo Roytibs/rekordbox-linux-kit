@@ -6,6 +6,10 @@ An install kit for **rekordbox 7** on **Arch Linux and derivatives** (CachyOS, M
 
 The kit installs a patched Wine built for rekordbox, using the [MrNorm/rekordbox-wine](https://github.com/MrNorm/rekordbox-wine) project. It then adds the settings needed for comfortable use. rekordbox itself is **not** included. It is proprietary software, downloaded from rekordbox.com during installation, and you sign in with your own AlphaTheta account.
 
+![rekordbox 7.3 on CachyOS with this kit](docs/screenshot.png)
+
+*rekordbox 7.3.0 on CachyOS, installed with this kit (125% UI scaling).*
+
 ## Installation
 
 ```bash
