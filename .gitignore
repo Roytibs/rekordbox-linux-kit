@@ -1,0 +1,6 @@
+# Rien de compilé ni de propriétaire dans le dépôt
+*.pkg.tar.*
+*.ico
+*.png
+*.zip
+*.exe
