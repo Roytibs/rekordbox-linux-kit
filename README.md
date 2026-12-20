@@ -1,5 +1,7 @@
 # rekordbox-linux-kit
 
+*[English version](README.en.md)*
+
 Kit d'installation de **rekordbox 7** sur **Arch Linux et dérivées** (CachyOS, Manjaro, EndeavourOS), avec une **Pioneer DDJ-400**.
 
 Le kit installe une version de Wine corrigée pour rekordbox, en s'appuyant sur le projet [MrNorm/rekordbox-wine](https://github.com/MrNorm/rekordbox-wine). Il ajoute ensuite les réglages qui manquent pour un usage confortable. rekordbox n'est **pas** inclus : c'est un logiciel propriétaire, téléchargé depuis rekordbox.com pendant l'installation. Vous vous connectez avec votre propre compte AlphaTheta.
@@ -7,7 +9,7 @@ Le kit installe une version de Wine corrigée pour rekordbox, en s'appuyant sur 
 ## Installation
 
 ```bash
-git clone <url-de-ce-dépôt> rekordbox-linux-kit
+git clone https://github.com/Roytibs/rekordbox-linux-kit.git
 cd rekordbox-linux-kit
 ./install.sh
 ```
